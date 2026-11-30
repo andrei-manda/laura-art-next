@@ -1,11 +1,18 @@
-import type { NextConfig } from 'next';
-import createNextIntlPlugin from 'next-intl/plugin';
-import { configWarnings, imageRemotePatterns, isLoopback, oldAddressRedirects, siteUrlFrom, strapiUrls } from './src/lib/env';
+import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+import {
+  configWarnings,
+  imageRemotePatterns,
+  isLoopback,
+  oldAddressRedirects,
+  siteUrlFrom,
+  strapiUrls,
+} from "./src/lib/env";
 
-const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
+const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 // A Vercel production build without a usable public address stops here, with
-// a clear message (see siteUrlFrom), instead of shipping localhost canonicals.
+// a clear message (see siteUrlFrom), instead of shipping localhost canonicals
 siteUrlFrom(process.env);
 
 // Addresses that end up in canonicals, previews and the sitemap: say so once,
