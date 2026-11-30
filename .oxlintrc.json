@@ -1,0 +1,42 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "react",
+    "typescript",
+    "oxc",
+    "nextjs"
+  ],
+  "ignorePatterns": [
+    ".next/**",
+    "next-env.d.ts"
+  ],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": [
+      "warn",
+      {
+        "allowConstantExport": true
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "src/app/**"
+      ],
+      "rules": {
+        "react/only-export-components": "off"
+      }
+    },
+    {
+      "files": [
+        "src/components/Header.tsx",
+        "src/components/Footer.tsx",
+        "src/components/Lightbox.tsx"
+      ],
+      "rules": {
+        "nextjs/no-img-element": "off"
+      }
+    }
+  ]
+}
