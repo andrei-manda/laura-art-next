@@ -6,20 +6,19 @@ export const SITE = {
   name: 'LAURA',
   /** Round mark, transparent outside the circle. Header, footer (inverted) and favicon. */
   logo: img('logo.png'),
-  email: 'hello@l-aur-a.art',
-  phone: '+40 000 000 000',
+  email: 'continuumartdesign@gmail.com',
+  phone: '+40 722 558 425',
   instagramUrl: '',
   pinterestUrl: '',
-  // Placeholder until the studio's street address is set below.
-  mapsUrl: 'https://maps.google.com/?q=Bucuresti',
+  mapsUrl: 'https://maps.google.com/?q=Strada+Fabrica+de+Chibrituri+24-25,+Sector+5,+Bucure%C8%99ti',
   /**
    * The studio as a place, for structured data (workshops are held there).
-   * Fill in the street and postcode together with `address` below; empty
-   * fields are left out.
+   * Keep in step with `address` below; empty fields (the postcode, for now)
+   * are left out.
    */
   studio: {
     name: 'Atelier L·AUR·A',
-    streetAddress: '',
+    streetAddress: 'Str. Fabrica de Chibrituri 24-25',
     postalCode: '',
     addressLocality: 'București',
     addressCountry: 'RO',
@@ -33,7 +32,7 @@ const en = {
   footerTagline:
     'Handmade jewelry, recycled glass and objects for everyday use. Studio visits in Bucharest by appointment.',
   locationLine: 'BUCHAREST, RO · 44.43°N 26.10°E',
-  address: ['Atelier L·AUR·A', '[Street and number]', '[Postcode] Bucharest', 'Romania'],
+  address: ['Atelier L·AUR·A', 'Str. Fabrica de Chibrituri 24-25', 'Bucharest, Sector 5', 'Romania'],
   hours: [
     { day: 'MON — WED', time: 'By appointment', isOpen: false },
     { day: 'THU — FRI', time: '11:00 — 19:00', isOpen: true },
@@ -53,7 +52,7 @@ export const SITE_COPY: Localized<typeof en> = {
     footerTagline:
       'Bijuterii lucrate manual, sticlă reciclată și obiecte pentru fiecare zi. Vizite în studioul din București, cu programare.',
     locationLine: 'BUCUREȘTI, RO · 44.43°N 26.10°E',
-    address: ['Atelier L·AUR·A', '[Strada și numărul]', '[Cod poștal] București', 'România'],
+    address: ['Atelier L·AUR·A', 'Str. Fabrica de Chibrituri 24-25', 'București, Sector 5', 'România'],
     hours: [
       { day: 'LUN — MIE', time: 'Cu programare', isOpen: false },
       { day: 'JOI — VIN', time: '11:00 — 19:00', isOpen: true },

@@ -110,9 +110,10 @@ The reader helpers are tested with `node --test scripts/html.test.mjs`.
   `/exhibitions`, `/exhibitions/<slug>`) redirect permanently, but only for
   links that point at the domain this site is served on: they help once it
   replaces the old site on the same domain and Vercel project.
-- **Placeholders in `src/content/site.ts`** to fill in: the studio's street and
-  postcode (`SITE.studio` and both `address` lines), `phone`, `instagramUrl`,
-  `pinterestUrl` and `mapsUrl`. The studio fields also feed the structured data.
+- **Still empty in `src/content/site.ts`**: the studio's postcode
+  (`SITE.studio.postalCode`), `instagramUrl` and `pinterestUrl` (the footer shows
+  the two names without a link until they are set). The studio fields also feed
+  the structured data.
 - **Duplicate titles**: two entries with the same title in one language share a
   `<title>` in search results. Rename one of them in Strapi (the development
   data has two English exhibitions titled "Light, Folded"). The whole-site

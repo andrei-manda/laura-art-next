@@ -1,3 +1,4 @@
+import { SITE } from '../../../content/site';
 import { screen, within } from '@testing-library/react';
 import { beforeEach, expect, it, vi } from 'vitest';
 import EcoGlassPage from './page';
@@ -69,7 +70,7 @@ it('links the featured card to its piece page and keeps the enquire link', async
   await renderPage(EcoGlassPage, 'ro');
   const featured = featuredSection('PIESA ÎN PRIM-PLAN');
   expect(within(featured).getByRole('link', { name: 'Clearwater Bottle' })).toHaveAttribute('href', '/sticla-eco/clearwater-bottle');
-  expect(within(featured).getByRole('link', { name: /Întreabă despre această piesă/ })).toHaveAttribute('href', 'mailto:hello@l-aur-a.art');
+  expect(within(featured).getByRole('link', { name: /Întreabă despre această piesă/ })).toHaveAttribute('href', `mailto:${SITE.email}`);
 });
 
 it('renders works without a slug unlinked, in the carousel and the featured card', async () => {

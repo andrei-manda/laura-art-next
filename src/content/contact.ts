@@ -46,6 +46,7 @@ const en = {
   mapsLinkText: 'Open in maps',
   hoursLabel: 'OPENING HOURS',
   directLabel: 'DIRECT',
+  directRows: { email: 'Email', phone: 'Phone' },
 
   routeCards: [
     { label: 'COMMISSIONS', colorKey: 'gold', title: 'Something made for you', paragraph: 'Wedding bands, a piece remade from stones you already own, or a small run for your shop. Allow six to ten weeks.' },
@@ -107,6 +108,7 @@ export const CONTACT: Localized<typeof en> = {
     mapsLinkText: 'Deschide în hartă',
     hoursLabel: 'PROGRAM',
     directLabel: 'DIRECT',
+    directRows: { email: 'Email', phone: 'Telefon' },
 
     routeCards: [
       { label: 'COMENZI', colorKey: 'gold', title: 'Ceva făcut pentru tine', paragraph: 'Verighete, o piesă refăcută din pietre pe care le ai deja sau o serie mică pentru magazinul tău. Durează între șase și zece săptămâni.' },

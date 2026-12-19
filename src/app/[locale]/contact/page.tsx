@@ -89,8 +89,14 @@ export default async function ContactPage({ params }: PageProps<'/[locale]/conta
             <div className="border-t border-ink/10 pt-6">
               <div className="mb-4 font-mono text-[11px] tracking-[.14em] text-muted">{page.directLabel}</div>
               <div className="grid gap-2.5 text-[14px]">
-                <a href={`mailto:${SITE.email}`} className="break-all text-ink no-underline">{SITE.email}</a>
-                <a href={`tel:${SITE.phone.replace(/\s/g, '')}`} className="text-ink no-underline">{SITE.phone}</a>
+                <div>
+                  <span className="text-muted">{page.directRows.email}: </span>
+                  <a href={`mailto:${SITE.email}`} className="break-all text-ink no-underline">{SITE.email}</a>
+                </div>
+                <div>
+                  <span className="text-muted">{page.directRows.phone}: </span>
+                  <a href={`tel:${SITE.phone.replace(/\s/g, '')}`} className="text-ink no-underline">{SITE.phone}</a>
+                </div>
                 {SITE.instagramUrl && (
                   <a
                     href={SITE.instagramUrl}

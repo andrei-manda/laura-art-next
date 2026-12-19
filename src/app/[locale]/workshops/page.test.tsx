@@ -1,3 +1,4 @@
+import { SITE } from '../../../content/site';
 import { act, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
@@ -389,7 +390,7 @@ it('falls back to the studio email when the failure has no field to point at', a
   const c = await openForm(user);
   await fillForm(user, c);
   await user.click(within(c).getByRole('button', { name: /trimite înscrierea/i }));
-  expect(await within(c).findByRole('alert')).toHaveTextContent('hello@l-aur-a.art');
+  expect(await within(c).findByRole('alert')).toHaveTextContent(SITE.email);
 });
 
 it('after a sign-up, "sign up another person" returns to the dates with an empty form', async () => {
